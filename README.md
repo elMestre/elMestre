@@ -27,6 +27,6 @@ Associate Professor at **Nebrija University** (School of Engineering), teaching 
 
 ## Links
 
-- [CV](https://masterfactories.com) - bilingual (ES/EN)
+- [CV](https://masterfactories.com)
 - [LinkedIn](https://linkedin.com/in/carlosmestre)
 - [Stack Overflow](https://stackoverflow.com/users/1555581/elmestre)
